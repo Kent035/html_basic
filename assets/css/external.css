@@ -1,0 +1,27 @@
+/*
+selector{
+property:value;
+property: value;
+}
+*/
+body{
+    background-color: rgb(21, 255, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h2{
+    color: brown;
+    text-align: center;
+}
+.container{
+    display: flex;
+    gap: 20px;
+    /* flex-direction: row; */
+    justify-content: space-evenly;
+
+}
+.services{
+    background-color: crimson;
+    border: 1px solid rgb(8, 26, 189);
+    padding: 20px;
+    flex: 250px;
+}

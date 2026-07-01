@@ -1,0 +1,45 @@
+body{
+    background-color: antiquewhite;
+    margin: 0;
+}
+h1{
+    color: darkgoldenrod;
+    text-align: center;
+}
+h2{
+    color: darkblue;
+}
+#intrest{
+    color: brown;
+}
+.project{
+    color: aqua;
+}
+.profile{
+    width: 200px;
+    height: 200px;
+    border-radius: 80px;
+    object-fit: cover;
+}
+#one{
+    color: blue;
+}
+#two{
+    color: chartreuse;
+}
+.opera{
+    background-color: darkorange;
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px;
+}
+.project{
+    background-color: rgb(20, 33, 220);
+    padding: 17px;
+    margin-top: 15px;
+     border-radius: 8px;
+     box-shadow: 0 0 5px color(srgb red green blue);
+     border-left: 5px solid coral;
+}

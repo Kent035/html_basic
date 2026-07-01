@@ -1,0 +1,16 @@
+body{
+    background-color: aquamarine;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+iframe,video{
+    border: 3px solid cornflowerblue;
+    border-radius: 10px;
+    box-shadow: 0 0 10px crimson;
+    margin-bottom: 25px;
+}
+h3{
+    color: blueviolet;
+}
+video{
+    background-color: blue;
+}
